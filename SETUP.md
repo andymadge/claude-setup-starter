@@ -26,13 +26,13 @@ Download to a **temporary folder**, never into the project itself.
 
 ```sh
 TMP="$(mktemp -d)"
-git clone --depth 1 https://github.com/StovBuilds/claude-setup-starter.git "$TMP/starter-src"
+git clone --depth 1 https://github.com/andymadge/claude-setup-starter.git "$TMP/starter-src"
 ```
 
 If `git` isn't installed, download the zip instead:
 
 ```sh
-curl -fsSL -o "$TMP/starter.zip" https://github.com/StovBuilds/claude-setup-starter/archive/refs/heads/main.zip
+curl -fsSL -o "$TMP/starter.zip" https://github.com/andymadge/claude-setup-starter/archive/refs/heads/main.zip
 unzip -q "$TMP/starter.zip" -d "$TMP" && mv "$TMP"/claude-setup-starter-main "$TMP/starter-src"
 ```
 

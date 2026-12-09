@@ -15,7 +15,7 @@ is clever code. It works whether you run one session or several at once.
 > files) in your project folder and paste this one line:
 >
 > ```
-> Set up https://github.com/StovBuilds/claude-setup-starter in this project. Follow its SETUP.md.
+> Set up https://github.com/andymadge/claude-setup-starter in this project. Follow its SETUP.md.
 > ```
 >
 > It downloads the files, asks you a few quick questions, and adds everything without overwriting
